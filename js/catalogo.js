@@ -21,6 +21,15 @@
     .trim();
 
   const caminho = (arquivo) => `${rootPath}${String(arquivo || '').replace(/^\.\//, '')}`;
+  // A chamada da capa acompanha a obra mais recente mesmo com filtros ativos.
+  const chamada = document.querySelector('.site-announcement-marquee');
+  const mensagem = chamada?.querySelector('.site-announcement-message');
+  if (mensagem && obras.length) {
+    const recente = obras.reduce((a, b) => b.data > a.data ? b : a);
+    chamada.href = caminho(recente.url);
+    mensagem.textContent = recente.anuncio || `${recente.titulo} já está no ar.`;
+  }
+
   const correspondeTipo = (obra) => tipo === 'todas' || (obra.tipos || []).includes(tipo);
   const correspondeBusca = (obra, termo) => !termo || normalizar([
     obra.titulo,

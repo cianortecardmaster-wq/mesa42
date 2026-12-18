@@ -1,5 +1,25 @@
 window.MESA42_OBRAS = [
   {
+    titulo: "A FINAL",
+    autor: "Neto",
+    data: "2026-12-18",
+    dataLabel: "18 de dezembro de 2026",
+    categoria: "Conto",
+    tipos: ["textos"],
+    resumo: "Otto se lembra do futuro. Enquanto Bruno e Clóvis discutem se isso lhe dá vantagem sobre Joel na final de Flesh and Blood, Otto tenta descobrir por que está segurando aquela carta.",
+    resumoHome: "Otto se lembra do futuro. Na final de Flesh and Blood, só queria lembrar por que separou aquela carta.",
+    url: "obras/a-final/",
+    imagem: "obras/a-final/assets/a-final.webp",
+    imagemAlt: "Com os olhos ampliados pelos óculos de fundo de garrafa, Otto encara a carta Sink Below diante das câmeras e da torcida.",
+    cta: "Ler conto",
+    palavras: 1249,
+    tempoLeitura: 7,
+    leituraAdultos: true,
+    avisoLeitura: "Linguagem imprópria.",
+    anuncio: "A FINAL já está no ar. Joel vai atacar. Otto já se arrependeu de não ter bloqueado.",
+    tags: ["ficção científica", "Flesh and Blood", "humor absurdo", "card game", "TEMR"]
+  },
+  {
     titulo: "Tudo, em Todo Lugar, Está Ofendido",
     autor: "Neto",
     data: "2026-11-11",
